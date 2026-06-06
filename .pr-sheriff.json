@@ -1,0 +1,16 @@
+{
+  "max_changed_lines": 180,
+  "max_changed_files": 12,
+  "require_tests_after_lines": 40,
+  "test_patterns": ["tests/**", "**/*_test.py"],
+  "sensitive_patterns": [".github/workflows/**", "migrations/**"],
+  "ignore_patterns": ["**/*.md", "assets/**"],
+  "path_rules": [
+    {
+      "name": "database migrations",
+      "patterns": ["migrations/**"],
+      "max_changed_lines": 30,
+      "require_tests_after_lines": 1
+    }
+  ]
+}
