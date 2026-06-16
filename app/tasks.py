@@ -12,3 +12,7 @@ def completion_percent(tasks: list[Task]) -> int:
         return 0
     completed = sum(task.done for task in tasks)
     return round(completed / len(tasks) * 100)
+
+
+def pending_titles(tasks: list[Task]) -> list[str]:
+    return [task.title for task in tasks if not task.done]
